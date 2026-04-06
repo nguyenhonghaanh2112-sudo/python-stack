@@ -1,0 +1,19 @@
+class Stack:
+    def __init__(self):
+        self.stack = []
+
+    def isEmpty(self):
+        return len(self.stack) == 0
+
+    def push(self, item):
+        self.stack.append(item)
+
+    def pop(self):
+        if self.isEmpty():
+            return -1
+        return self.stack.pop()
+
+    def peek(self):
+        if self.isEmpty():
+            return -1
+        return self.stack[-1]
